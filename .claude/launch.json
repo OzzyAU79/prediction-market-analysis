@@ -1,0 +1,23 @@
+{
+  "version": "0.0.1",
+  "configurations": [
+    {
+      "name": "analyze",
+      "runtimeExecutable": "uv",
+      "runtimeArgs": ["run", "main.py", "analyze"],
+      "port": 0
+    },
+    {
+      "name": "index",
+      "runtimeExecutable": "uv",
+      "runtimeArgs": ["run", "main.py", "index"],
+      "port": 0
+    },
+    {
+      "name": "test",
+      "runtimeExecutable": "uv",
+      "runtimeArgs": ["run", "pytest", "tests/", "-v"],
+      "port": 0
+    }
+  ]
+}
